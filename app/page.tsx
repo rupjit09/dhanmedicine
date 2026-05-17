@@ -24,7 +24,7 @@
 // - Tailwind CSS
 // - Responsive Design
 //
-export default function MedicineManufacturerWebsite(): JSX.Element {
+export default function MedicineManufacturerWebsite() {
   const medicines = [
     {
       id: 1,
