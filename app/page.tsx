@@ -2,11 +2,19 @@
 
 import { useState, useEffect } from 'react';
 
+type Medicine = {
+  id: number;
+  name: string;
+  category: string;
+  description: string;
+  pack: string;
+};
+
 export default function MedicineManufacturerWebsite() {
   const [searchQuery, setSearchQuery] = useState('');
-  const [filteredMedicines, setFilteredMedicines] = useState([]);
+  const [filteredMedicines, setFilteredMedicines] = useState<Medicine[]>([]);
   const [isScrolled, setIsScrolled] = useState(false);
-  const medicines = [
+  const medicines: Medicine[] = [
     {
       id: 1,
       name: "Paracure 500",
